@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_URL = 'http://localhost:8000'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000'
 
 export const submitResponse = async (file, question, candidateName, candidateEmail) => {
     const formData = new FormData()
@@ -16,11 +16,3 @@ export const getSubmissions = async () => {
     const response = await axios.get(`${API_URL}/api/submissions`)
     return response.data
 }
-
-
-
-
-
-
-
-
