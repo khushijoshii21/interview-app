@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #14151A;
+  --surface: #1C1D23;
+  --surface-raised: #24252C;
+  --border: #2E2F38;
+  --text: #F5F3EE;
+  --text-muted: #9496A1;
+  --rec: #E5484D;
+  --tape: #E8A33D;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: 'Inter', sans-serif;
+}
+
+.font-display {
+  font-family: 'Oswald', sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.font-mono {
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.03em;
+}
+
+@keyframes rec-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.rec-dot {
+  animation: rec-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes wave-bar {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.wave-bar {
+  animation: wave-bar 0.9s ease-in-out infinite;
+  transform-origin: bottom;
+}
