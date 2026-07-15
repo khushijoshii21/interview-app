@@ -7,7 +7,7 @@ A full-stack web application that lets candidates record and submit video/audio 
 
 > Note: the backend is hosted on a free tier and spins down after inactivity — the first request may take 30–50 seconds to wake up.
 
-![Interview Studio homepage](docs/screenshot.png)
+![Interview Studio homepage](docs/image.png)
 
 ---
 
