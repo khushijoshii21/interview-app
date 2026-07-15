@@ -45,6 +45,7 @@ A full-stack web application that lets candidates record and submit video/audio 
 ---
 
 ## Project Structure
+```
 interview-app/
 │
 ├── client/                      # React frontend
@@ -57,11 +58,13 @@ interview-app/
 │   └── package.json
 │
 └── server/                      # FastAPI backend
-├── main.py
-├── database.py
-├── requirements.txt
-├── test_main.py
-└── uploads/                 # Stored recordings (gitignored)
+    ├── main.py
+    ├── database.py
+    ├── requirements.txt
+    ├── test_main.py
+    └── uploads/                 # Stored recordings (gitignored)
+```
+
 ---
 
 ## Prerequisites
